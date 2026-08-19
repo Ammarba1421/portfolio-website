@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ammar Baamer - COO of 1K Leaders, Venture Builder, and FinTech Entrepreneur Portfolio.">
+    <title>Ammar Baamer | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">Ammar</span>Baamer
+            </a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button id="theme-toggle" aria-label="Toggle dark/light mode" class="theme-btn">
+                <!-- Moon Icon (Dark Mode active) -->
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                </svg>
+                <!-- Sun Icon (Light Mode active) -->
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m2.828 0l-.707-.707m12.728-12.728l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-gradients">
+                <div class="gradient-1"></div>
+                <div class="gradient-2"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Venture Builder & FinTech Leader</span>
+                    <h1 class="hero-title">Building the Next Generation Startup Ecosystem</h1>
+                    <p class="hero-description">
+                        I am the <strong>COO of 1K Leaders</strong>, a Co-Founder of <strong>Sindbad.Tech</strong>, and a passionate entrepreneur. I specialize in building startup ecosystems, managing financial bots, and accelerating business growth.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#experience" class="btn btn-primary">Explore Experience</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text-card">
+                        <p>
+                            I am a passionate entrepreneur with a diverse background that bridges technical engineering and executive leadership. I have hands-on experience in financial bot management, technical analysis, and extensive knowledge of e-commerce, digital marketing, and social media advertising.
+                        </p>
+                        <p>
+                            As the founder of the <strong>Excellence Growth Foundation for Business Services</strong> and multiple e-commerce stores, I focus on fostering innovation, business management, and scale. My mission is to build robust systems that facilitate startup growth across Saudi Arabia and the wider region.
+                        </p>
+                    </div>
+                    <div class="about-stats-card">
+                        <div class="stat-item">
+                            <span class="stat-num">30k+</span>
+                            <span class="stat-label">Sales Achieved in E-commerce</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">350+</span>
+                            <span class="stat-label">E-commerce Orders Managed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">10x</span>
+                            <span class="stat-label">Misk Saudi Leaders Program</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <h2 class="section-title">Professional Journey</h2>
+                <p class="section-subtitle">Click on any role to view detailed achievements and contributions.</p>
+                <div class="timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">August 2024 - Present</span>
+                                <h3 class="role-title">Mentor</h3>
+                                <h4 class="company-name">Plug and Play Tech Center</h4>
+                                <span class="location">Riyadh, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Guiding and mentoring early-stage startups within the ecosystem to scale operations, refine business models, and pitch to regional and global investors.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">December 2023 - Present</span>
+                                <h3 class="role-title">Chief Operating Officer</h3>
+                                <h4 class="company-name">1K Leaders</h4>
+                                <span class="location">Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Overseeing organizational operations, aligning strategy with execution, and building initiatives that empower startup founders and leaders across the region.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">April 2024 - October 2024</span>
+                                <h3 class="role-title">Participant (10x Saudi Leaders)</h3>
+                                <h4 class="company-name">Misk Leadership | مسك القادة</h4>
+                                <span class="location">Riyadh, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Selected for the prestigious Misk Leadership training program designed to prepare elite Saudi professionals for high-impact leadership roles in the Kingdom.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">September 2023 - December 2023</span>
+                                <h3 class="role-title">Participant (Misk Accelerator)</h3>
+                                <h4 class="company-name">Plug and Play Tech Center</h4>
+                                <span class="location">Riyadh, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Joined the Misk Accelerator Program organized by Misk Foundation and operated by Plug And Play to scale startup foundations and product-market fit.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">September 2022 - December 2023</span>
+                                <h3 class="role-title">Participant (Tomoh Program)</h3>
+                                <h4 class="company-name">MonshaatSA</h4>
+                                <span class="location">Riyadh, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Joined the Tomoh Program by Monsha'at as the co-founder of one of the fast-growing SMEs in Saudi Arabia.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">June 2021 - December 2023</span>
+                                <h3 class="role-title">Co-Founder / COO</h3>
+                                <h4 class="company-name">Sindbad.Tech | سندباد.تك</h4>
+                                <span class="location">Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Led business strategy, operations, and platform development for Sindbad.Tech, focusing on FinTech and e-commerce infrastructure solutions.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">April 2019 - March 2023</span>
+                                <h3 class="role-title">Founder / CEO</h3>
+                                <h4 class="company-name">Multiple E-Merchant</h4>
+                                <span class="location">Jeddah, Makkah, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Managed and grew successful e-commerce stores on popular regional and global platforms like Salla, Haraj, Souq.com, and Amazon. Achieved more than 30,000 sales across 350+ orders.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 8 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">October 2022 - January 2023</span>
+                                <h3 class="role-title">Participant (Misk Launchpad)</h3>
+                                <h4 class="company-name">Startupbootcamp</h4>
+                                <span class="location">Riyadh, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Completed the intensive Misk Launchpad Accelerator Program organized by Misk and operated by Startupbootcamp.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 9 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">February 2022 - July 2022</span>
+                                <h3 class="role-title">Participant (FinTech Accelerator)</h3>
+                                <h4 class="company-name">Flat6Labs</h4>
+                                <span class="location">Riyadh, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Completed the regulatory and business track of the FinTech Accelerator Program organized by Fintech Saudi and operated by Flat6Labs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 10 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">January 2022 - May 2022</span>
+                                <h3 class="role-title">Mechanical Engineer</h3>
+                                <h4 class="company-name">Saudi Kayan Petrochemical Company</h4>
+                                <span class="location">Jubail Industrial City, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Worked with the Phenolics team within the Specialty Area Maintenance Department (SAM). Handled maintenance tasks at Phenolics, Amaine, and PBA sites, applying proper engineering and maintenance skills.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 11 -->
+                    <div class="timeline-item" onclick="toggleDetails(this)">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date">February 2021 - August 2021</span>
+                                <h3 class="role-title">Digital Marketing Manager</h3>
+                                <h4 class="company-name">Arabian Tasaly World EST</h4>
+                                <span class="location">Jubail Industrial City, Saudi Arabia</span>
+                            </div>
+                            <div class="timeline-details">
+                                <p>Worked as a digital marketer, website developer, and social media manager. Revamped the company website to improve the customer journey, hitting target metrics and driving over 60,000 sales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-grid">
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                            </svg>
+                        </div>
+                        <span class="edu-date">June 2021 - October 2021</span>
+                        <h3>Professional Diploma</h3>
+                        <h4>E-Commerce & Digital Marketing</h4>
+                        <p class="edu-inst">The University of Texas at Austin – Center for Professional Education (CPE)</p>
+                    </div>
+
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <span class="edu-date">September 2018 - May 2022</span>
+                        <h3>Associate of Science - AS</h3>
+                        <h4>Mechanical Maintenance Engineering Technology</h4>
+                        <p class="edu-inst">Jubail Industrial College</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Certifications Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="skills-grid">
+                    <!-- Skills -->
+                    <div class="skills-block">
+                        <h2 class="section-title">Top Skills</h2>
+                        <div class="skills-list">
+                            <span class="skill-tag">Start-up Ventures</span>
+                            <span class="skill-tag">Working with Investors</span>
+                            <span class="skill-tag">Seed Capital</span>
+                            <span class="skill-tag">Venture Building</span>
+                            <span class="skill-tag">E-Commerce</span>
+                            <span class="skill-tag">Digital Marketing</span>
+                            <span class="skill-tag">FinTech Ecosystems</span>
+                            <span class="skill-tag">Technical Analysis</span>
+                        </div>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="certifications-block">
+                        <h2 class="section-title">Certifications</h2>
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="cert-title">edX Verified Certificate</h3>
+                                <p class="cert-name">Entrepreneurship Adventures - مغامرات ريادة الأعمال</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title text-center">Get in Touch</h2>
+                <p class="section-subtitle text-center">Let's connect and discuss building the next big venture together.</p>
+                
+                <div class="contact-grid">
+                    <!-- Email Card -->
+                    <a href="mailto:ammar@1kleaders.com" class="contact-card">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h3>Email Me</h3>
+                        <p>ammar@1kleaders.com</p>
+                    </a>
+
+                    <!-- Phone Card -->
+                    <a href="tel:+966552221828" class="contact-card">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                        </div>
+                        <h3>Call Me</h3>
+                        <p>+966 55 222 1828</p>
+                    </a>
+
+                    <!-- LinkedIn Card -->
+                    <a href="https://www.linkedin.com/in/ammar-baamer" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="linkedin-svg">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>ammar-baamer</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Ammar Baamer. Built with elegance.</p>
+    </footer>
+
+    <!-- JavaScript logic -->
+    <script src="script.js"></script>
+</body>
+</html>
